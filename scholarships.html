@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scholarships | Career Trajectory</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark">
+    <div class="container">
+        <a href="index.html" class="navbar-brand">Career <span>Trajectory</span></a>
+        <div id="navAuth" class="d-flex align-items-center gap-2"></div>
+    </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+    <div class="container">
+        <h1>Scholarship Guidance</h1>
+        <p>Fully funded opportunities from top governments worldwide — click any card to learn more</p>
+        <a href="index.html" style="color:rgba(255,255,255,.65); text-decoration:none; font-size:.88rem;">
+            <i class="fas fa-arrow-left me-1"></i> Back to Home
+        </a>
+    </div>
+</div>
+
+<div class="container py-5">
+
+
+    <!-- Scholarship cards -->
+    <div class="scholarship-card fade-in delay-1" data-bs-toggle="modal" data-bs-target="#fulbrightModal">
+        <div class="scholarship-icon">🇺🇸</div>
+        <div>
+            <h5>Fulbright Scholarship</h5>
+            <p>Fully funded Master's/PhD by US Government. Covers tuition, travel, living allowance & health insurance.</p>
+        </div>
+        <span class="scholarship-tag">Fully Funded</span>
+    </div>
+
+    <div class="scholarship-card fade-in delay-2" data-bs-toggle="modal" data-bs-target="#cheveningModal">
+        <div class="scholarship-icon">🇬🇧</div>
+        <div>
+            <h5>Chevening Scholarship</h5>
+            <p>UK government-funded 1-year Master's program with stipend, travel & tuition fees fully covered.</p>
+        </div>
+        <span class="scholarship-tag">Fully Funded</span>
+    </div>
+
+    <div class="scholarship-card fade-in delay-3" data-bs-toggle="modal" data-bs-target="#mextModal">
+        <div class="scholarship-icon">🇯🇵</div>
+        <div>
+            <h5>MEXT Scholarship (Japan)</h5>
+            <p>Japanese government scholarship. Full tuition + monthly stipend + round-trip airfare for UG, PG & PhD.</p>
+        </div>
+        <span class="scholarship-tag">Fully Funded</span>
+    </div>
+
+    <div class="scholarship-card fade-in delay-1" data-bs-toggle="modal" data-bs-target="#australiaModal">
+        <div class="scholarship-icon">🇦🇺</div>
+        <div>
+            <h5>Australia Awards</h5>
+            <p>Australian government scholarship for developing country students. Full coverage including living expenses.</p>
+        </div>
+        <span class="scholarship-tag">Fully Funded</span>
+    </div>
+
+    <div class="scholarship-card fade-in delay-2" data-bs-toggle="modal" data-bs-target="#daadModal">
+        <div class="scholarship-icon">🇩🇪</div>
+        <div>
+            <h5>DAAD Scholarship (Germany)</h5>
+            <p>German Academic Exchange Service offers funding for international students in Germany at any study level.</p>
+        </div>
+        <span class="scholarship-tag">Partial–Full</span>
+    </div>
+
+    <div class="scholarship-card fade-in delay-3" data-bs-toggle="modal" data-bs-target="#commonwealthModal">
+        <div class="scholarship-icon">🌍</div>
+        <div>
+            <h5>Commonwealth Scholarship</h5>
+            <p>For students from Commonwealth countries. Covers Master's/PhD study in the UK with full funding.</p>
+        </div>
+        <span class="scholarship-tag">Fully Funded</span>
+    </div>
+
+    <!-- Timeline section -->
+    <div class="mt-5 fade-in">
+        <h3 style="font-family:'Playfair Display',serif; color:var(--navy); margin-bottom: 28px;">📅 Scholarship Timeline</h3>
+        <div class="row g-3">
+            <div class="col-md-3 col-6">
+                <div style="background:white; border-radius:14px; padding:20px; text-align:center; box-shadow:var(--shadow-sm); border-top: 4px solid var(--teal);">
+                    <div style="font-size:1.5rem; margin-bottom:8px;">📋</div>
+                    <div style="font-weight:700; color:var(--navy); font-size:.9rem; margin-bottom:4px;">Jan – Mar</div>
+                    <div style="color:var(--gray-600); font-size:.8rem;">Research & shortlist scholarships</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div style="background:white; border-radius:14px; padding:20px; text-align:center; box-shadow:var(--shadow-sm); border-top: 4px solid var(--gold);">
+                    <div style="font-size:1.5rem; margin-bottom:8px;">✍️</div>
+                    <div style="font-weight:700; color:var(--navy); font-size:.9rem; margin-bottom:4px;">Apr – Jul</div>
+                    <div style="color:var(--gray-600); font-size:.8rem;">Write SOP & gather documents</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div style="background:white; border-radius:14px; padding:20px; text-align:center; box-shadow:var(--shadow-sm); border-top: 4px solid var(--blue);">
+                    <div style="font-size:1.5rem; margin-bottom:8px;">📨</div>
+                    <div style="font-weight:700; color:var(--navy); font-size:.9rem; margin-bottom:4px;">Aug – Nov</div>
+                    <div style="color:var(--gray-600); font-size:.8rem;">Apply! Most deadlines fall here</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div style="background:white; border-radius:14px; padding:20px; text-align:center; box-shadow:var(--shadow-sm); border-top: 4px solid #22c55e;">
+                    <div style="font-size:1.5rem; margin-bottom:8px;">🎉</div>
+                    <div style="font-weight:700; color:var(--navy); font-size:.9rem; margin-bottom:4px;">Dec – Feb</div>
+                    <div style="color:var(--gray-600); font-size:.8rem;">Await results & plan visa</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODALS -->
+<div class="modal fade" id="fulbrightModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header"><h4 class="modal-title">🇺🇸 Fulbright Scholarship (USA)</h4><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body">
+                <ul class="modal-info-list">
+                    <li><i class="fas fa-check-circle"></i><strong>Funding</strong>Fully funded by US Government</li>
+                    <li><i class="fas fa-graduation-cap"></i><strong>Level</strong>Master's & PhD programs</li>
+                    <li><i class="fas fa-university"></i><strong>Covers</strong>Tuition fees 100%</li>
+                    <li><i class="fas fa-wallet"></i><strong>Stipend</strong>Monthly living allowance</li>
+                    <li><i class="fas fa-plane"></i><strong>Travel</strong>Airfare (to & from USA) covered</li>
+                    <li><i class="fas fa-heartbeat"></i><strong>Insurance</strong>Health insurance provided</li>
+                    <li><i class="fas fa-star"></i><strong>Requirements</strong>Strong academic record, IELTS/TOEFL, leadership</li>
+                </ul>
+                <div class="modal-note"><i class="fas fa-external-link-alt"></i><span>Apply at <strong>fulbrightprogram.org</strong> — deadlines vary by country, typically October–February.</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="cheveningModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header"><h4 class="modal-title">🇬🇧 Chevening Scholarship (UK)</h4><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body">
+                <ul class="modal-info-list">
+                    <li><i class="fas fa-check-circle"></i><strong>Funding</strong>Fully funded by UK Government (FCDO)</li>
+                    <li><i class="fas fa-graduation-cap"></i><strong>Level</strong>1-year Master's program only</li>
+                    <li><i class="fas fa-university"></i><strong>Tuition</strong>100% covered</li>
+                    <li><i class="fas fa-wallet"></i><strong>Stipend</strong>Monthly living allowance</li>
+                    <li><i class="fas fa-plane"></i><strong>Travel</strong>Airfare both ways included</li>
+                    <li><i class="fas fa-award"></i><strong>Key Requirement</strong>2+ years work experience & leadership</li>
+                    <li><i class="fas fa-language"></i><strong>Language</strong>IELTS score typically required</li>
+                </ul>
+                <div class="modal-note"><i class="fas fa-external-link-alt"></i><span>Apply at <strong>chevening.org</strong> — deadline is typically early November each year.</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="mextModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header"><h4 class="modal-title">🇯🇵 MEXT Scholarship (Japan)</h4><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body">
+                <ul class="modal-info-list">
+                    <li><i class="fas fa-check-circle"></i><strong>Funding</strong>Fully funded by Japanese Government</li>
+                    <li><i class="fas fa-graduation-cap"></i><strong>Level</strong>UG, Master's & PhD available</li>
+                    <li><i class="fas fa-university"></i><strong>Tuition</strong>100% covered</li>
+                    <li><i class="fas fa-wallet"></i><strong>Stipend</strong>¥117,000–143,000/month</li>
+                    <li><i class="fas fa-plane"></i><strong>Travel</strong>Round-trip airfare included</li>
+                    <li><i class="fas fa-language"></i><strong>Language</strong>Japanese training provided</li>
+                    <li><i class="fas fa-calendar"></i><strong>Apply</strong>Via Japanese Embassy in your country</li>
+                </ul>
+                <div class="modal-note"><i class="fas fa-external-link-alt"></i><span>Two routes: Embassy recommendation or University recommendation. Embassy route typically opens April–June.</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="australiaModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header"><h4 class="modal-title">🇦🇺 Australia Awards</h4><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body">
+                <ul class="modal-info-list">
+                    <li><i class="fas fa-check-circle"></i><strong>Funding</strong>Fully funded by Australian Government (DFAT)</li>
+                    <li><i class="fas fa-graduation-cap"></i><strong>Level</strong>Master's & PhD programs</li>
+                    <li><i class="fas fa-university"></i><strong>Tuition</strong>100% covered</li>
+                    <li><i class="fas fa-home"></i><strong>Living</strong>Monthly living allowance provided</li>
+                    <li><i class="fas fa-plane"></i><strong>Travel</strong>Airfare to/from Australia covered</li>
+                    <li><i class="fas fa-heartbeat"></i><strong>Insurance</strong>Overseas Student Health Cover included</li>
+                    <li><i class="fas fa-globe"></i><strong>Eligibility</strong>Students from developing countries only</li>
+                </ul>
+                <div class="modal-note"><i class="fas fa-external-link-alt"></i><span>Apply at <strong>dfat.gov.au/australiaawards</strong> — deadlines vary by country, typically Feb–April.</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="daadModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header"><h4 class="modal-title">🇩🇪 DAAD Scholarship (Germany)</h4><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body">
+                <ul class="modal-info-list">
+                    <li><i class="fas fa-check-circle"></i><strong>Funding</strong>German Academic Exchange Service</li>
+                    <li><i class="fas fa-graduation-cap"></i><strong>Level</strong>UG, Master's, PhD & Research</li>
+                    <li><i class="fas fa-wallet"></i><strong>Stipend</strong>€861–€1,200/month depending on level</li>
+                    <li><i class="fas fa-heartbeat"></i><strong>Insurance</strong>Health & accident insurance included</li>
+                    <li><i class="fas fa-university"></i><strong>Tuition</strong>Usually free (German public unis)</li>
+                    <li><i class="fas fa-language"></i><strong>Language</strong>Programs available in English & German</li>
+                </ul>
+                <div class="modal-note"><i class="fas fa-external-link-alt"></i><span>Explore programs at <strong>daad.de</strong> — multiple programs with different deadlines throughout the year.</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="commonwealthModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header"><h4 class="modal-title">🌍 Commonwealth Scholarship (UK)</h4><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body">
+                <ul class="modal-info-list">
+                    <li><i class="fas fa-check-circle"></i><strong>Funding</strong>UK Commonwealth Scholarship Commission</li>
+                    <li><i class="fas fa-globe"></i><strong>Eligibility</strong>Citizens of Commonwealth member countries</li>
+                    <li><i class="fas fa-graduation-cap"></i><strong>Level</strong>Master's & PhD programs</li>
+                    <li><i class="fas fa-university"></i><strong>Tuition</strong>100% covered</li>
+                    <li><i class="fas fa-wallet"></i><strong>Stipend</strong>Monthly living allowance</li>
+                    <li><i class="fas fa-plane"></i><strong>Travel</strong>Airfare covered</li>
+                    <li><i class="fas fa-calendar"></i><strong>Deadline</strong>Typically October–November</li>
+                </ul>
+                <div class="modal-note"><i class="fas fa-external-link-alt"></i><span>Apply via your national nominating agency. Find details at <strong>cscuk.fcdo.gov.uk</strong>.</span></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer style="padding: 30px 0; margin-top: 20px;">
+    <div class="container text-center">
+        <p style="margin:0; color: rgba(255,255,255,.5); font-size:.85rem;">© 2026 Career Trajectory • Global Education Experts</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

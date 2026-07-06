@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | Career Trajectory</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="auth-page">
+    <div class="auth-box">
+        <div class="brand">Career <span>Trajectory</span></div>
+        <h4 style="color:var(--navy); text-align:center; margin-bottom:6px; font-size:1.3rem;">Welcome back</h4>
+        <p style="color:var(--gray-600); text-align:center; font-size:.88rem; margin-bottom:28px;">Sign in to your account</p>
+        
+        <form onsubmit="handleLogin(event)">
+            <div class="mb-1">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" class="auth-input" placeholder="you@example.com" required>
+            </div>
+            <div class="mb-1">
+                <label for="password">Password</label>
+                <div style="position:relative;">
+                    <input type="password" id="password" class="auth-input" placeholder="Enter your password" required style="padding-right:44px;">
+                    <button type="button" onclick="togglePwd('password', this)" style="position:absolute; right:14px; top:50%; transform:translateY(-50%); background:none; border:none; color:var(--gray-400); cursor:pointer; font-size:.9rem;">
+                        <i class="fas fa-eye"></i>
+                    </button>
+                </div>
+            </div>
+            <button type="submit" class="btn-auth">
+                <i class="fas fa-sign-in-alt me-2"></i> Login
+            </button>
+        </form>
+
+        <div class="auth-link">
+            New here? <a href="signup.html">Create an Account</a>
+        </div>
+        <div class="auth-link mt-1">
+            <a href="index.html" style="color:var(--gray-400); font-size:.82rem;">
+                <i class="fas fa-arrow-left me-1"></i> Back to Home
+            </a>
+        </div>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+<script>
+function togglePwd(id, btn) {
+    const inp = document.getElementById(id);
+    const icon = btn.querySelector('i');
+    if (inp.type === 'password') {
+        inp.type = 'text';
+        icon.className = 'fas fa-eye-slash';
+    } else {
+        inp.type = 'password';
+        icon.className = 'fas fa-eye';
+    }
+}
+</script>
+</body>
+</html>

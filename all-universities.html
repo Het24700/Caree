@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Universities | Career Trajectory</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark">
+    <div class="container">
+        <a href="index.html" class="navbar-brand">Career <span>Trajectory</span></a>
+        <div id="navAuth" class="d-flex align-items-center gap-2"></div>
+    </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+    <div class="container">
+        <h1 id="pageTitle">All Top Universities</h1>
+        <p>Discover the world's best universities — filter by country, search by name or degree</p>
+        <a href="index.html" style="color:rgba(255,255,255,.65); text-decoration:none; font-size:.88rem;">
+            <i class="fas fa-arrow-left me-1"></i> Back to Home
+        </a>
+    </div>
+</div>
+
+<!-- CONTROLS (sticky) -->
+<div class="uni-controls">
+    <div class="container">
+        <div class="d-flex flex-wrap align-items-center gap-3 mb-3">
+            <!-- Search -->
+            <div class="uni-search-wrap">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="uniSearch" placeholder="Search university, degree, country...">
+            </div>
+            <!-- Results count -->
+            <div class="results-count ms-auto" id="resultsCount">Showing <span>0</span> universities</div>
+        </div>
+        <!-- Filter tabs -->
+        <div class="filter-tabs">
+            <button class="filter-tab active" data-country="all"> All</button>
+            <button class="filter-tab" data-country="usa"> USA</button>
+            <button class="filter-tab" data-country="uk"> UK</button>
+            <button class="filter-tab" data-country="india"> India</button>
+            <button class="filter-tab" data-country="australia"> Australia</button>
+            <button class="filter-tab" data-country="japan"> Japan</button>
+            <button class="filter-tab" data-country="canada"> Canada</button>
+            <button class="filter-tab" data-country="germany">   Germany</button>
+            <button class="filter-tab" data-country="favorites" style="margin-left:auto; border-color:#e53e3e; color:#e53e3e;">❤️ Saved</button>
+        </div>
+    </div>
+</div>
+
+<!-- UNIVERSITY GRID -->
+<div class="container py-5">
+    <div id="content" class="row g-4"></div>
+</div>
+
+<!-- MODAL -->
+<div class="modal fade" id="uniModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered" style="max-width:520px;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalTitle"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+</div>
+
+<!-- FAVORITES BAR -->
+<div class="favorites-bar" id="favoritesBar" onclick="document.querySelector('[data-country=favorites]').click()">
+    <i class="fas fa-heart" style="color:#e53e3e;"></i>
+    Saved Universities
+    <div class="fav-count">0</div>
+</div>
+
+<!-- FOOTER -->
+<footer style="padding: 30px 0;">
+    <div class="container text-center">
+        <p style="margin:0; color: rgba(255,255,255,.5); font-size:.85rem;">© 2026 Career Trajectory • Global Education Experts</p>
+    </div>
+</footer>
+
+<script src="js/auth.js"></script>
+<script src="js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
